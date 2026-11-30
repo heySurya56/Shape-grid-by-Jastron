@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: /Shape-grid-by-Jastron/',
+    base: '/Shape-grid-by-Jastron/',
     plugins: [
       react(),
       tailwindcss(),
