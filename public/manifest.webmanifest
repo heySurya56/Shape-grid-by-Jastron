@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "SHAPE GRID & POWER GRID",
+  "short_name": "SHAPE GRID",
+  "description": "Two independent geometric and numeric merging puzzle games with unlimited progression, custom grids, daily streaks, and offline play.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0D1017",
+  "background_color": "#0D1017",
+  "categories": ["games", "puzzle"],
+  "icons": [
+    {
+      "src": "./pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
